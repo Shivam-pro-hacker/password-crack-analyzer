@@ -1,0 +1,9 @@
+password
+123456
+admin
+qwerty
+letmein
+welcome
+iloveyou
+abc123
+password123
