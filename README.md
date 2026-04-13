@@ -65,17 +65,33 @@ Your data stays **with you**.
 [Dictionary Attack]  → Not effective
 [Hybrid Attack]      → Minutes
 [Brute Force]        → 359.8 days
+```
 
 ---
 
 ## 🚀 INSTALLATION (LOCAL)
 
+Install dependencies:
+
 ```bash
 pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
 streamlit run app.py
+```
+
+(Optional) CLI mode:
+
+```bash
+python main.py
+```
 
 ---
 
-## License
+## 👨‍💻 AUTHOR
 
-MIT License © Shivam
+**Shivam**  
+Cybersecurity enthusiast focused on real-world attack simulation.
