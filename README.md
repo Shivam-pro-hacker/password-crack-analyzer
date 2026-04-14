@@ -94,4 +94,3 @@ python main.py
 ## 👨‍💻 AUTHOR
 
 **Shivam**  
-Cybersecurity enthusiast focused on real-world attack simulation.
